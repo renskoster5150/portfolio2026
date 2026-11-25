@@ -94,7 +94,6 @@ function renderFooter(page) {
   footer.append(
     fragment(`
       <div class="footer wrap">
-        <p class="eyebrow">what's next?</p>
         <a class="footer__cta" href="${cta.href}" data-magnetic>
           <span data-split data-reveal="words">${cta.text}</span>${ARROW}
         </a>
