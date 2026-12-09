@@ -55,7 +55,7 @@ export const PROJECTS = [
     title: "Klein Media Icons",
     year: 2026,
     categories: ["branding"],
-    summary: "Six main icons and nineteen sub icons for Klein Media's services, each cluster with its own colour.",
+    summary: "6 main icons and 19 sub icons for Klein Media's services, each cluster with its own colour.",
     thumb: image("img/km-icons/hero.webp", 1500, 868),
     cover: image("img/km-icons/hero.webp", 1500, 868),
   },
